@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitness Forever Gym | Train Smart. Train Strong.</title>
+    <meta name="description" content="Join Fitness Forever Gym today. Experience premium equipment, expert trainers, and a community built for progress. Start your 7-day free trial now!">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;0,800;0,900;1,700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#" class="logo" aria-label="Fitness Forever Home">
+                <svg class="logo-icon" viewBox="0 0 100 100" width="40" height="40">
+                    <defs>
+                        <linearGradient id="logo-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#ff0d0d" />
+                            <stop offset="100%" stop-color="#990000" />
+                        </linearGradient>
+                    </defs>
+                    <!-- Dumbbell / Infinity combined symbol representing Fitness Forever -->
+                    <path d="M20,50 Q35,30 50,50 T80,50 Q65,70 50,50 T20,50 Z" fill="none" stroke="url(#logo-grad)" stroke-width="8" stroke-miterlimit="10"/>
+                    <circle cx="20" cy="50" r="10" fill="url(#logo-grad)" />
+                    <circle cx="80" cy="50" r="10" fill="url(#logo-grad)" />
+                    <line x1="12" y1="50" x2="88" y2="50" stroke="#ffffff" stroke-width="4" stroke-dasharray="4,2" />
+                </svg>
+                <span class="logo-text">FITNESS<span class="text-red">FOREVER</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About Us</a></li>
+                    <li><a href="#programs" class="nav-link">Programs</a></li>
+                    <li><a href="#trainers" class="nav-link">Trainers</a></li>
+                    <li><a href="#membership" class="nav-link">Membership</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#contact" class="btn btn-red btn-header">
+                    <span>JOIN NOW</span>
+                    <svg class="arrow-icon" viewBox="0 0 24 24" width="16" height="16">
+                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </a>
+                
+                <button class="burger-menu" id="burgerToggle" aria-label="Toggle Navigation">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge animate-fade-in">
+                    <span class="badge-dot"></span>
+                    <span>LEVEL UP YOUR LIFE</span>
+                </div>
+                
+                <h1 class="hero-title animate-reveal">
+                    <span>NO EXCUSES.</span><br>
+                    <span class="text-red font-italic">JUST RESULTS.</span><br>
+                    <span>BE YOUR BEST.</span>
+                </h1>
+                
+                <p class="hero-desc animate-fade-in-up">
+                    Premium equipment. Expert trainers. A community that pushes you to achieve more. This is more than a gym. This is Fitness Forever.
+                </p>
+                
+                <div class="hero-actions animate-fade-in-up">
+                    <a href="#contact" class="btn btn-red">
+                        <span>JOIN NOW</span>
+                        <svg class="arrow-icon" viewBox="0 0 24 24" width="18" height="18">
+                            <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
+                    <a href="#programs" class="btn btn-outline">
+                        <span>EXPLORE PROGRAMS</span>
+                    </a>
+                </div>
+
+                <div class="hero-social-proof animate-fade-in-up">
+                    <div class="avatar-group">
+                        <div class="avatar" style="background-image: url('https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&h=100&q=80')"></div>
+                        <div class="avatar" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&h=100&q=80')"></div>
+                        <div class="avatar" style="background-image: url('https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&h=100&q=80')"></div>
+                        <div class="avatar" style="background-image: url('https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&h=100&q=80')"></div>
+                    </div>
+                    <div class="social-proof-text">
+                        <span class="highlight">25,000+</span> MEMBERS
+                        <span class="subtext">Join a community built for progress.</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Overlays & Interactive Badges on Hero -->
+            <div class="hero-visual">
+                <div class="floating-badge badge-trial animate-float-slow">
+                    <div class="badge-icon-bg">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                            <line x1="16" y1="2" x2="16" y2="6"/>
+                            <line x1="8" y1="2" x2="8" y2="6"/>
+                            <line x1="3" y1="10" x2="21" y2="10"/>
+                        </svg>
+                    </div>
+                    <div class="badge-info">
+                        <h4>7 DAYS</h4>
+                        <p class="text-red">FREE TRIAL</p>
+                        <span>NO COMMITMENT</span>
+                    </div>
+                </div>
+
+                <a href="#about" class="floating-badge badge-visit animate-float-medium">
+                    <div class="badge-icon-bg bg-red">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                    </div>
+                    <div class="badge-info">
+                        <h4>EXPLORE</h4>
+                        <p>OUR SITE</p>
+                    </div>
+                    <div class="badge-arrow">
+                        <svg viewBox="0 0 24 24" width="16" height="16">
+                            <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Bar -->
+    <section class="features-bar">
+        <div class="container features-container">
+            <div class="feature-item reveal-slide-up">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6.5 6.5h11M6.5 17.5h11M3 10.5h18M3 13.5h18" stroke-linecap="round"/>
+                        <circle cx="4" cy="12" r="2"/>
+                        <circle cx="20" cy="12" r="2"/>
+                    </svg>
+                </div>
+                <div class="feature-text">
+                    <h3>PREMIUM EQUIPMENT</h3>
+                    <p>State-of-the-art machines for optimal results.</p>
+                </div>
+            </div>
+            
+            <div class="feature-item reveal-slide-up" style="transition-delay: 0.1s;">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                </div>
+                <div class="feature-text">
+                    <h3>EXPERT TRAINERS</h3>
+                    <p>Certified professionals here to guide you.</p>
+                </div>
+            </div>
+
+            <div class="feature-item reveal-slide-up" style="transition-delay: 0.2s;">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                    </svg>
+                </div>
+                <div class="feature-text">
+                    <h3>HEALTHY LIFESTYLE</h3>
+                    <p>Nutrition guidance and total wellness support.</p>
+                </div>
+            </div>
+
+            <div class="feature-item reveal-slide-up" style="transition-delay: 0.3s;">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                    </svg>
+                </div>
+                <div class="feature-text">
+                    <h3>ACHIEVE GOALS</h3>
+                    <p>Set targets, track progress, and stay motivated.</p>
+                </div>
+            </div>
+
+            <div class="feature-item reveal-slide-up" style="transition-delay: 0.4s;">
+                <div class="feature-icon">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                        <circle cx="9" cy="7" r="4"/>
+                        <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                        <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                    </svg>
+                </div>
+                <div class="feature-text">
+                    <h3>STRONG COMMUNITY</h3>
+                    <p>Train together, grow together, succeed together.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-info reveal-slide-left">
+                <span class="section-subtitle">ABOUT US</span>
+                <h2 class="section-title">
+                    WE BUILD MORE THAN MUSCLES.<br>
+                    <span class="text-red">WE BUILD CHAMPIONS.</span>
+                </h2>
+                <p class="about-desc">
+                    At Fitness Forever Gym, we are committed to helping you unlock your full potential through high-intensity training, scientific nutrition, and unwavering community support. Our state-of-the-art facilities offer the ideal environment for beginners and competitive athletes alike to break boundaries and achieve physical excellence.
+                </p>
+
+                <!-- Stats Grid -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3 class="stat-number" data-target="25000">0</h3>
+                        <p class="stat-label">Members Assisted</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number" data-target="100">0</h3>
+                        <p class="stat-label">Expert Trainers</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number" data-target="20">0</h3>
+                        <p class="stat-label">Locations Nationwide</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number" data-target="4.9" data-decimals="1">0</h3>
+                        <p class="stat-label">Google Rating</p>
+                    </div>
+                </div>
+
+                <a href="#contact" class="btn btn-red">
+                    <span>LEARN MORE ABOUT US</span>
+                    <svg class="arrow-icon" viewBox="0 0 24 24" width="18" height="18">
+                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/>
+                    </svg>
+                </a>
+            </div>
+
+            <!-- Video Preview Card -->
+            <div class="about-visual reveal-slide-right">
+                <div class="video-preview-card">
+                    <img src="images/about_rope.jpg" alt="Woman training with battle ropes at Fitness Forever Gym" class="video-thumbnail">
+                    <div class="video-overlay">
+                        <button class="play-btn" aria-label="Watch our gym video story">
+                            <span class="play-icon"></span>
+                            <span class="pulse-ring"></span>
+                        </button>
+                        <div class="video-text">
+                            <h3>YOUR TODAY</h3>
+                            <h4 class="text-red">DETERMINES YOUR TOMORROW</h4>
+                            <a href="#" class="watch-link">
+                                <span>WATCH OUR STORY</span>
+                                <svg viewBox="0 0 24 24" width="16" height="16" class="mini-arrow">
+                                    <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Programs Section -->
+    <section id="programs" class="programs">
+        <div class="container">
+            <div class="programs-header text-center reveal-fade">
+                <span class="section-subtitle">OUR PROGRAMS</span>
+                <h2 class="section-title">TRAIN SMART. TRAIN STRONG.</h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <div class="programs-grid">
+                <!-- Program Card 1 -->
+                <div class="program-card reveal-scale" style="transition-delay: 0.0s;">
+                    <div class="program-img-wrapper">
+                        <img src="images/prog_muscle.jpg" alt="Muscle Building Training" class="program-img">
+                    </div>
+                    <div class="program-content">
+                        <div class="program-icon-badge">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M6.5 6.5h11M6.5 17.5h11M3 10.5h18M3 13.5h18" stroke-linecap="round"/>
+                                <circle cx="4" cy="12" r="2"/>
+                                <circle cx="20" cy="12" r="2"/>
+                            </svg>
+                        </div>
+                        <h3>MUSCLE BUILDING</h3>
+                        <p>Build lean, powerful muscle and increase functional strength through proven hypertrophy-based training programs.</p>
+                        <a href="#contact" class="program-link">
+                            <span>LEARN MORE</span>
+                            <svg viewBox="0 0 24 24" width="16" height="16">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Program Card 2 -->
+                <div class="program-card reveal-scale" style="transition-delay: 0.1s;">
+                    <div class="program-img-wrapper">
+                        <img src="images/prog_weight.jpg" alt="Weight Loss Program" class="program-img">
+                    </div>
+                    <div class="program-content">
+                        <div class="program-icon-badge">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                            </svg>
+                        </div>
+                        <h3>WEIGHT LOSS</h3>
+                        <p>Burn fat fast, elevate your metabolism, and build cardiovascular endurance using active interval training.</p>
+                        <a href="#contact" class="program-link">
+                            <span>LEARN MORE</span>
+                            <svg viewBox="0 0 24 24" width="16" height="16">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Program Card 3 -->
+                <div class="program-card reveal-scale" style="transition-delay: 0.2s;">
+                    <div class="program-img-wrapper">
+                        <img src="images/prog_toning.jpg" alt="Fitness & Toning Exercises" class="program-img">
+                    </div>
+                    <div class="program-content">
+                        <div class="program-icon-badge">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9M13.73 21a2 2 0 0 1-3.46 0"/>
+                            </svg>
+                        </div>
+                        <h3>FITNESS & TONING</h3>
+                        <p>Sculpt your body, improve overall flexibility, and build posture using high-repetition bodyweight and light resistance.</p>
+                        <a href="#contact" class="program-link">
+                            <span>LEARN MORE</span>
+                            <svg viewBox="0 0 24 24" width="16" height="16">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Program Card 4 -->
+                <div class="program-card reveal-scale" style="transition-delay: 0.3s;">
+                    <div class="program-img-wrapper">
+                        <img src="images/prog_strength.jpg" alt="Strength Training Sessions" class="program-img">
+                    </div>
+                    <div class="program-content">
+                        <div class="program-icon-badge">
+                            <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                            </svg>
+                        </div>
+                        <h3>STRENGTH & ATHLETICS</h3>
+                        <p>Increase raw power output, enhance dynamic stamina, and condition your core for high-intensity athletic output.</p>
+                        <a href="#contact" class="program-link">
+                            <span>LEARN MORE</span>
+                            <svg viewBox="0 0 24 24" width="16" height="16">
+                                <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="trainers">
+        <div class="container">
+            <div class="trainers-header text-center reveal-fade">
+                <span class="section-subtitle">EXPERT COACHES</span>
+                <h2 class="section-title">MEET THE TEAM</h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <div class="trainers-grid">
+                <!-- Trainer 1 -->
+                <div class="trainer-card reveal-slide-up">
+                    <div class="trainer-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?auto=format&fit=crop&w=400&h=500&q=80" alt="Trainer Marcus Vance" class="trainer-img">
+                        <div class="trainer-socials">
+                            <a href="#" class="social-icon" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></svg></a>
+                            <a href="#" class="social-icon" aria-label="Twitter"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <span class="trainer-role">Head Strength Coach</span>
+                        <h3>Marcus Vance</h3>
+                    </div>
+                </div>
+
+                <!-- Trainer 2 -->
+                <div class="trainer-card reveal-slide-up" style="transition-delay: 0.1s;">
+                    <div class="trainer-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?auto=format&fit=crop&w=400&h=500&q=80" alt="Trainer Sarah Connor" class="trainer-img">
+                        <div class="trainer-socials">
+                            <a href="#" class="social-icon" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></svg></a>
+                            <a href="#" class="social-icon" aria-label="Twitter"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <span class="trainer-role">HIIT & Weight Loss Expert</span>
+                        <h3>Sarah Connor</h3>
+                    </div>
+                </div>
+
+                <!-- Trainer 3 -->
+                <div class="trainer-card reveal-slide-up" style="transition-delay: 0.2s;">
+                    <div class="trainer-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=400&h=500&q=80" alt="Trainer David Goggins" class="trainer-img">
+                        <div class="trainer-socials">
+                            <a href="#" class="social-icon" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></svg></a>
+                            <a href="#" class="social-icon" aria-label="Twitter"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+                        </div>
+                    </div>
+                    <div class="trainer-info">
+                        <span class="trainer-role">Calisthenics & Toning Coach</span>
+                        <h3>Alex Carter</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Section -->
+    <section id="membership" class="membership">
+        <div class="container">
+            <div class="membership-header text-center reveal-fade">
+                <span class="section-subtitle">PRICING PLANS</span>
+                <h2 class="section-title">CHOOSE YOUR PATH</h2>
+                <div class="title-bar"></div>
+            </div>
+
+            <div class="membership-grid">
+                <!-- Plan 1 -->
+                <div class="membership-card reveal-slide-up">
+                    <div class="card-badge">STANDARD</div>
+                    <div class="card-header">
+                        <h3>Basic Pass</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">29</span>
+                            <span class="period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="card-features">
+                        <li><span class="check-icon">&#10003;</span> Access to Gym Floor</li>
+                        <li><span class="check-icon">&#10003;</span> Standard Equipment</li>
+                        <li><span class="check-icon">&#10003;</span> Locker Room & Showers</li>
+                        <li class="muted"><span class="cross-icon">&#10005;</span> Free Group Classes</li>
+                        <li class="muted"><span class="cross-icon">&#10005;</span> 1-on-1 Coaching Session</li>
+                    </ul>
+                    <div class="card-footer">
+                        <a href="#contact" class="btn btn-outline btn-full">CHOOSE PLAN</a>
+                    </div>
+                </div>
+
+                <!-- Plan 2 (Featured) -->
+                <div class="membership-card featured reveal-slide-up" style="transition-delay: 0.1s;">
+                    <div class="card-badge bg-red">MOST POPULAR</div>
+                    <div class="card-header">
+                        <h3>Elite Membership</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">49</span>
+                            <span class="period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="card-features">
+                        <li><span class="check-icon">&#10003;</span> 24/7 Premium Gym Floor Access</li>
+                        <li><span class="check-icon">&#10003;</span> Unlimited Group Classes</li>
+                        <li><span class="check-icon">&#10003;</span> Sauna & Wellness Spa Access</li>
+                        <li><span class="check-icon">&#10003;</span> 2 Personal Trainer Sessions/mo</li>
+                        <li><span class="check-icon">&#10003;</span> Customized Nutrition Plan</li>
+                    </ul>
+                    <div class="card-footer">
+                        <a href="#contact" class="btn btn-red btn-full">GET ELITE PASS</a>
+                    </div>
+                </div>
+
+                <!-- Plan 3 -->
+                <div class="membership-card reveal-slide-up" style="transition-delay: 0.2s;">
+                    <div class="card-badge">ULTIMATE</div>
+                    <div class="card-header">
+                        <h3>VIP Platinum</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount">89</span>
+                            <span class="period">/mo</span>
+                        </div>
+                    </div>
+                    <ul class="card-features">
+                        <li><span class="check-icon">&#10003;</span> Full Access to All Global Locations</li>
+                        <li><span class="check-icon">&#10003;</span> Daily 1-on-1 Coaching Session</li>
+                        <li><span class="check-icon">&#10003;</span> VIP Locker & Dry Cleaning</li>
+                        <li><span class="check-icon">&#10003;</span> Unlimited Guest Passes</li>
+                        <li><span class="check-icon">&#10003;</span> Complimentary Protein Shakes</li>
+                    </ul>
+                    <div class="card-footer">
+                        <a href="#contact" class="btn btn-outline btn-full">GO VIP PLATINUM</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bottom Red CTA Banner -->
+    <section class="cta-banner reveal-scale">
+        <div class="cta-banner-bg"></div>
+        <div class="container cta-container">
+            <div class="cta-logo">
+                <svg viewBox="0 0 100 100" width="70" height="70">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#ffffff" stroke-width="6"/>
+                    <path d="M30,50 L45,65 L70,35" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </div>
+            <div class="cta-content">
+                <h2>READY TO TRANSFORM YOUR LIFE?</h2>
+                <p>Join Fitness Forever Gym today and take the first step toward a stronger, healthier, better you.</p>
+            </div>
+            <div class="cta-action">
+                <a href="#contact" class="btn btn-white btn-glow">
+                    <span>VISIT OUR WEBSITE</span>
+                    <svg viewBox="0 0 24 24" width="18" height="18" class="arrow-icon">
+                        <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" class="contact-section">
+        <div class="container contact-container">
+            <div class="contact-info-panel reveal-slide-left">
+                <span class="section-subtitle">GET IN TOUCH</span>
+                <h2 class="section-title">FITNESS FOREVER HEADQUARTERS</h2>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/>
+                                <circle cx="12" cy="10" r="3"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>LOCATION</h4>
+                            <p>102 Strength Avenue, Power District, NY 10001</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>PHONE NUMBER</h4>
+                            <p>+1 (555) 909-8877</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <polyline points="22,6 12,13 2,6"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>EMAIL ADDRESS</h4>
+                            <p>info@fitnessforever.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                    <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></svg></a>
+                    <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+                    <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polyline points="9.75,15.02 15.5,11.75 9.75,8.48"/></svg></a>
+                </div>
+            </div>
+
+            <!-- Booking/Contact Form -->
+            <div class="contact-form-panel reveal-slide-right">
+                <h3>GET YOUR 7-DAY FREE TRIAL</h3>
+                <p>Register online today and access our world-class facilities absolutely free for one week.</p>
+                <form id="freeTrialForm" class="trial-form">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" required placeholder="+1 (555) 000-0000">
+                    </div>
+                    <div class="form-group">
+                        <label for="program-select">Interested Program</label>
+                        <select id="program-select" required>
+                            <option value="" disabled selected>Select a program</option>
+                            <option value="muscle">Muscle Building</option>
+                            <option value="weight">Weight Loss</option>
+                            <option value="toning">Fitness & Toning</option>
+                            <option value="strength">Strength & Athletics</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-red btn-full">
+                        <span>CLAIM FREE TRIAL</span>
+                        <svg viewBox="0 0 24 24" width="18" height="18" class="arrow-icon">
+                            <path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </button>
+                    <div id="formStatus" class="form-status"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Copyright -->
+    <footer class="footer-bar">
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Fitness Forever Gym. All Rights Reserved. Designed for physical perfection.</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Use</a>
+                <a href="#">Gym Policies</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
